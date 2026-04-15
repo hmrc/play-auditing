@@ -21,10 +21,11 @@ import uk.gov.hmrc.play.audit.http.connector.{DatastreamMetrics, Counter}
 
 trait DatastreamMetricsMock {
 
-  def mockDatastreamMetrics(metricsKey: Option[String]): DatastreamMetrics = DatastreamMetrics(
-    mock[Counter],
-    mock[Counter],
-    mock[Counter],
-    metricsKey
-  )
+  def mockDatastreamMetrics(metricsKey: Option[String]): DatastreamMetrics =
+    DatastreamMetrics(
+      mock[Counter],
+      mock[Counter],
+      mock[Counter],
+      metricsKey
+    )
 }

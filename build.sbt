@@ -5,9 +5,9 @@ val scala2_13 = "2.13.16"
 val scala3    = "3.3.6"
 
 ThisBuild / majorVersion     := 9
-ThisBuild / scalaVersion     := scala2_13
+ThisBuild / scalaVersion     := scala3
 ThisBuild / isPublicArtefact := true
-ThisBuild / scalacOptions    ++= Seq("-feature")
+ThisBuild / scalacOptions ++= Seq("-feature")
 
 lazy val library = (project in file("."))
   .settings(publish / skip := true)
@@ -24,4 +24,4 @@ lazy val playAuditingPlay30 = Project("play-auditing-play-30", file("play-auditi
   .settings( // https://github.com/sbt/sbt-buildinfo
     buildInfoKeys    := Seq[BuildInfoKey](version),
     buildInfoPackage := "uk.gov.hmrc.audit"
-   )
+  )
