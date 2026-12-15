@@ -6,10 +6,10 @@ object LibDependencies {
   val httpVerbsVersion = "15.9.0"
 
   val common = Seq(
-    "org.scalatest"          %% "scalatest"               % "3.2.20"       % Test,
-    "com.vladsch.flexmark"   %  "flexmark-all"            % "0.64.8"       % Test,
-    "org.scalatestplus"      %% "scalacheck-1-19"         % "3.2.20.0"     % Test,
-    "org.scalatestplus"      %% "mockito-5-23"            % "3.2.20.0"     % Test
+    "org.scalatest"          %% "scalatest"           % "3.2.20"       % Test,
+    "com.vladsch.flexmark"   %  "flexmark-all"        % "0.64.8"       % Test,
+    "org.scalatestplus"      %% "scalacheck-1-19"     % "3.2.20.0"     % Test,
+    "org.scalatestplus"      %% "mockito-5-23"        % "3.2.20.0"     % Test
   )
 
   val play30 = Seq(
