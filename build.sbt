@@ -1,8 +1,8 @@
 import sbt.Keys._
 import sbt._
 
-val scala2_13 = "2.13.16"
-val scala3    = "3.3.6"
+val scala2_13 = "2.13.18"
+val scala3    = "3.3.9"
 
 ThisBuild / majorVersion     := 9
 ThisBuild / scalaVersion     := scala2_13
